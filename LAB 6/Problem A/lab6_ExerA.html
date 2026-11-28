@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rock, Paper, Scissors</title>
+<!-- Link external stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header section -->
+<header>
+<h1>Rock, Paper, Scissors</h1>
+<p>Enter your name, click Start Game, then choose Rock, Paper, or Scissors.</p>
+</header>
+
+<!-- Player setup section -->
+<section>
+<label for="playerName">Name:</label>
+<input type="text" id="playerName">
+<button onclick="startGame()">Start Game</button>
+<p id="welcomeMsg"></p>
+</section>
+
+<!-- Game choices and images section -->
+<section>
+<button onclick="playRound('rock')">Rock</button>
+<button onclick="playRound('paper')">Paper</button>
+<button onclick="playRound('scissors')">Scissors</button>
+<div class="arena">
+<div class="choice-box">
+<p>You</p>
+<img id="playerImg" src="rock.png" alt="Player Choice">
+</div>
+<span class="vs">VS</span>
+<div class="choice-box">
+<p>Computer</p>
+<img id="computerImg" src="rock.png" alt="Computer Choice">
+</div>
+</div></section>
+
+<!-- Result and score section -->
+<section>
+<p id="result"></p>
+<p>
+Wins: <span id="wins">0</span>
+Losses: <span id="losses">0</span>
+Draws: <span id="draws">0</span>
+</p>
+</section>
+
+<!-- History table and control buttons -->
+<section>
+<table id="history">
+<thead>
+<tr>
+<th>Round</th>
+<th>You</th>
+<th>Computer</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody id="historyBody"></tbody>
+</table>
+<button onclick="showSummary()">Show Summary</button>
+<button onclick="resetGame()">Reset</button>
+<p id="summary"></p>
+</section>
+
+<!-- Footer section -->
+<footer>
+<p id="startTime"></p>
+<p>&copy; 2026 Computer Science Club</p>
+</footer>
+
+<!-- Link external JavaScript file -->
+<script src="game.js"></script>
+
+
+</body>
+</html>

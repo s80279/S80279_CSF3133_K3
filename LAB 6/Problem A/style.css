@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+}
+
+header, section {
+  background-color: #ffffff;
+  border: 1px solid #e0e4e8;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-bottom: 14px;
+}
+
+header {
+  background-color: #164a6e;
+  color: #ffffff;
+  border: none;
+}
+
+header p {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  color: #dce8f0;
+}
+
+button {
+  padding: 8px 14px;
+  background-color: #1f5f8b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+button:hover {
+  background-color: #154360;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 16px;
+}
+
+.choice-box {
+  text-align: center;
+}
+
+.choice-box p {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.vs {
+  font-weight: bold;
+  color: #666;
+}
+
+img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+#history th, #history td {
+  border: 1px solid #d0d7de;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+#history th {
+  background-color: #164a6e;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 16px;
+}

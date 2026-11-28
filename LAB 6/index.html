@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab Exercise 6 - Dynamic Quiz Application</title>
+<!-- Link external stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="quiz-container">
+
+<!-- 1. Header introducing the quiz -->
+<header class="quiz-header">
+<h1>Web Interface Design Quiz</h1>
+<p>Test your HTML, CSS, and JavaScript knowledge before time runs out!</p>
+</header>
+
+<!-- 2. Section displaying the question, answer options, and countdown timer -->
+<main>
+<div class="status-bar">
+<span id="question-progress">Question 1</span>
+<span id="timer">Time Left: 15s</span>
+</div>
+
+<section id="quiz-section">
+<h2 id="question-text">Loading question...</h2>
+<!-- Radio/option buttons will be rendered here by JavaScript -->
+<div id="options-container" class="options-list"></div>
+</section>
+
+<!-- 3. Section showing immediate feedback after checking an answer -->
+<section id="feedback-section" class="feedback" aria-live="polite"></section>
+
+<!-- 4. Buttons to submit an answer and move to the next question -->
+<div class="controls">
+<button type="button" id="submit-btn" onclick="checkAnswer()">Submit Answer</button>
+<button type="button" id="next-btn" onclick="nextQuestion()" disabled>Next Question</button>
+</div>
+</main>
+
+<!-- 5. Footer displaying the final score after finishing -->
+<footer id="score-footer" class="quiz-footer">
+<p id="score-display">Current Score: 0</p>
+</footer>
+</div>
+
+<!-- Link external JavaScript file -->
+<script src="script.js"></script>
+
+</body>
+</html>

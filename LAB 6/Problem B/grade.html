@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grade Calculator</title>
+<!-- Link external stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h2>Student Grade Calculator</h2>
+
+<!-- Prevent default form reload so result stays on page -->
+<form name="gradeForm" onsubmit="return checkMark()">
+<label for="name">Name:</label>
+<input type="text" id="name" name="name"><br>
+<label for="mark">Mark (0-100): </label>
+<input type="text" id="mark" name="mark"><br>
+<button type="submit">Check Grade</button>
+<!-- Button to generate random mark 0-100 -->
+<button type="button" onclick="randomMark()">Random Mark</button>
+</form>
+
+<p id="result"></p>
+<!-- Display checked date and time below result -->
+<p id="checkedTime"></p>
+<!-- Fix function name casing to match showTable() -->
+<button onclick="showTable()">Show Grade Table</button>
+<div id="tableContainer"></div>
+
+<!-- Fix script filename to grade.js -->
+<script src="grade.js"></script>
+
+</body>
+</html>

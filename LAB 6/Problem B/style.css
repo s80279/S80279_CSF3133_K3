@@ -1,0 +1,35 @@
+/* Page and form styling */
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+}
+
+button {
+padding: 8px 12px;
+background-color: #1f5f8b;
+color: white;
+border: none;
+cursor: pointer;
+margin-top: 8px;
+}
+
+button:hover {
+background-color: #154360;
+}
+
+/* Grade table styling */
+table {
+border-collapse: collapse;
+margin-top: 10px;
+}
+
+th, td {
+border: 1px solid #333;
+padding: 8px 14px;
+text-align: center;
+}
+
+th {
+background-color: #1f5f8b;
+color: white;
+}
