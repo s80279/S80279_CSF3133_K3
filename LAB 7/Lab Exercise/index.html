@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terengganu Trails - Travel Blog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="sidenav">
+<a href="#hero">Home</a>
+<a href="#gallery">Slideshow</a>
+<a href="#author">Profile</a>
+<a href="#progress-faq">Progress & FAQ</a>
+<a href="#signup">Sign Up</a>
+</nav>
+
+<div class="main">
+
+<header class="hero" id="hero">
+<img src="hero.jpg" alt="Coastal view in Terengganu">
+<div class="hero-overlay">
+<h1>Terengganu Trails</h1>
+<p>Weekend road trips, beaches, and local food spots along the east coast.</p>
+</div>
+</header>
+
+<section class="box" id="gallery">
+<h2>Trip Highlights</h2>
+<div class="slideshow">
+<div class="slide"><img src="slide1.jpg" alt="Beach sunset"></div>
+<div class="slide"><img src="slide2.jpg" alt="Island water"></div>
+<div class="slide"><img src="slide3.jpg" alt="Hill viewpoint"></div>
+</div>
+</section>
+
+<!-- 5. Profile Card -->
+<section class="box" id="author">
+<h2>About the Author</h2>
+<div class="card">
+<img src="profile.jpg" alt="Aija portrait" class="avatar">
+<h3>Aija</h3>
+<p class="title">Student Travel Blogger</p>
+<p>Sharing budget-friendly weekend itineraries and photo notes from around Malaysia.</p>
+<div class="links">
+<a href="https://instagram.com" target="_blank" rel="noopener">IG</a>
+<a href="https://youtube.com" target="_blank" rel="noopener">YT</a>
+<a href="https://tiktok.com" target="_blank" rel="noopener">TT</a>
+</div>
+</div>
+</section>
+
+<section class="box" id="progress-faq">
+<h2>2026 Trip Goal Progress</h2>
+<div class="progress-wrap">
+<div class="progress-fill" id="trip-bar">70%</div>
+</div>
+
+<h2>Quick FAQ</h2>
+<button type="button" class="collapsible">How often are new guides posted?</button>
+<div class="panel">
+<p>New travel notes and photo lists go up every two weeks.</p>
+</div>
+
+<button type="button" class="collapsible">Can readers suggest spots?</button>
+<div class="panel">
+<p>Yes, use the sign-up and note form below to share recommendations.</p>
+</div>
+</section>
+
+<!-- 2. Form on Image -->
+<section class="box" id="signup">
+<h2>Join the Newsletter</h2>
+<div class="form-banner">
+<form class="signup-box" id="newsletter-form">
+<label for="name">Name</label>
+<input type="text" id="name" name="name" required>
+
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+
+<label for="interest">Favorite Trip Type</label>
+<select id="interest" name="interest" required>
+<option value="">-- Choose one --</option>
+<option value="beaches">Beaches & Islands</option>
+<option value="food">Local Food Trails</option>
+<option value="hiking">Hills & Nature</option>
+</select>
+
+<button type="submit">Subscribe</button>
+<p id="form-msg"></p>
+</form>
+</div>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

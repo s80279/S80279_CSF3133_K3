@@ -1,0 +1,238 @@
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f6f8;
+color: #1f2937;
+}
+
+.sidenav {
+position: fixed;
+top: 0;
+left: 0;
+width: 165px;
+height: 100%;
+background-color: #0f3d3e;
+padding-top: 20px;
+}
+
+.sidenav a {
+display: block;
+color: #ffffff;
+padding: 12px 16px;
+text-decoration: none;
+font-size: 15px;
+}
+
+.sidenav a:hover {
+background-color: #1f6f78;
+}
+
+.main {
+margin-left: 165px;
+}
+
+.hero {
+position: relative;
+}
+
+.hero img {
+width: 100%;
+height: 320px;
+object-fit: cover;
+display: block;
+}
+
+.hero-overlay {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+background-color: rgba(15, 23, 42, 0.65);
+color: #ffffff;
+padding: 20px 26px;
+border-radius: 8px;
+text-align: center;
+max-width: 80%;
+}
+
+.hero-overlay h1 {
+margin: 0 0 8px;
+}
+
+.hero-overlay p {
+margin: 0;
+}
+
+.box {
+padding: 28px 24px;
+}
+
+.slide {
+display: none;
+}
+
+.slide img {
+width: 100%;
+max-width: 700px;
+height: 280px;
+object-fit: cover;
+border-radius: 8px;
+display: block;
+}
+
+.card {
+max-width: 320px;
+background-color: #ffffff;
+border: 1px solid #d1d5db;
+border-radius: 10px;
+padding: 20px;
+text-align: center;
+}
+
+.avatar {
+width: 110px;
+height: 110px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.title {
+color: #4b5563;
+font-size: 14px;
+margin: 4px 0 10px;
+}
+
+.links a {
+display: inline-block;
+margin: 6px 6px 0;
+padding: 6px 10px;
+background-color: #e5e7eb;
+color: #111827;
+text-decoration: none;
+border-radius: 5px;
+font-size: 13px;
+}
+
+.links a:hover {
+background-color: #d1d5db;
+}
+
+.progress-wrap {
+max-width: 600px;
+height: 24px;
+background-color: #e5e7eb;
+border-radius: 6px;
+overflow: hidden;
+margin-bottom: 24px;
+}
+
+.progress-fill {
+width: 70%;
+height: 100%;
+background-color: #1f6f78;
+color: #ffffff;
+text-align: center;
+line-height: 24px;
+font-size: 14px;
+transition: width 0.4s ease;
+}
+
+.collapsible {
+width: 100%;
+max-width: 600px;
+display: block;
+text-align: left;
+padding: 12px 14px;
+margin-top: 8px;
+background-color: #ffffff;
+border: 1px solid #d1d5db;
+border-radius: 6px;
+cursor: pointer;
+font-size: 15px;
+}
+
+.collapsible:hover {
+background-color: #f9fafb;
+}
+
+.panel {
+display: none;
+max-width: 600px;
+background-color: #ffffff;
+border: 1px solid #e5e7eb;
+border-top: none;
+padding: 12px 14px;
+border-radius: 0 0 6px 6px;
+}
+
+.form-banner {
+background-image: url("images/form-bg.jpg");
+background-size: cover;
+background-position: center;
+padding: 32px;
+border-radius: 10px;
+}
+
+.signup-box {
+max-width: 420px;
+background-color: rgba(255, 255, 255, 0.92);
+padding: 20px;
+border-radius: 8px;
+}
+
+.signup-box label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+font-size: 14px;
+}
+
+.signup-box input,
+.signup-box select {
+width: 100%;
+padding: 8px;
+margin-top: 4px;
+box-sizing: border-box;
+border: 1px solid #9ca3af;
+border-radius: 4px;
+}
+
+.signup-box button {
+margin-top: 16px;
+padding: 10px 16px;
+background-color: #0f3d3e;
+color: #ffffff;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.signup-box button:hover {
+background-color: #1f6f78;
+}
+
+@media (max-width: 768px) {
+.sidenav {
+width: 115px;
+}
+
+.main {
+margin-left: 115px;
+}
+
+.box {
+padding: 20px 14px;
+}
+
+.form-banner {
+padding: 16px;
+}
+
+.hero img {
+height: 240px;
+}
+}

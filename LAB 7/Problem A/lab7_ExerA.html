@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoKampus Volunteer Day</title>
+<link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+<body>
+<!--
+Error 1 (Line 9): .banner used position: static instead of position: relative, so .banner-text was not positioned over the banner image.
+Error 2 (Line 12): .banner-text used rgb(0, 0, 0) instead of rgba(...) so the background was solid instead of transparent.
+Error 3 (Line 39): getElementsByClassName("slides") used the wrong class name; the HTML uses "slide".
+Error 4 (Line 44): slides[slideIndex] used 1-based index after slideIndex++ instead of slides[slideIndex - 1].
+Error 5 (Line 45): setTimeout(showSlides(), 3000) invoked the function immediately instead of passing showSlides.
+Error 6 (Line 49): getElementById("Join") had a capital J, while the button id is "join".
+Error 7 (Line 52): style.width = progress was missing "%" (progress + "%").
+Error 8 (Line 55): querySelector("collapsible") missed the dot for class selector (".collapsible").
+Error 9 (Line 58): if (panel.style.display = "block") used assignment (=) instead of comparison (===).
+-->
+
+<!-- Side navigation -->
+<nav class="sidenav">
+<a href="#top">Home</a>
+<a href="#volunteer">Volunteer</a>
+<a href="#faq">FAQ</a>
+</nav>
+
+<!-- Main content -->
+<div class="main" id="top">
+<div class="banner">
+<img src="banner.jpg" alt="Students cleaning the beach">
+<h1 class="banner-text">EcoKampus Volunteer Day</h1>
+</div>
+
+<!-- Slideshow -->
+<div class="slideshow">
+<div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+<div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+<div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+</div>
+
+<!-- Volunteer progress section -->
+<section id="volunteer">
+<h2>Volunteer Registration Progress</h2>
+<div class="progress-container">
+<div class="progress-bar" id="bar">0%</div>
+</div>
+
+<p id="status-msg"></p>
+<button type="button" id="join">Join as Volunteer</button>
+<button type="button" id="reset">Reset</button>
+</section>
+
+<!-- FAQ section -->
+<section id="faq">
+<h2>Frequently Asked Questions</h2>
+
+<button type="button" class="collapsible">Who can join?</button>
+<div class="content"><p>All UMT students are welcome.</p></div>
+
+<button type="button" class="collapsible">Do I need to bring my own gloves?</button>
+<div class="content"><p>No, gloves and trash bags will be provided at the registration booth.</p></div>
+
+<button type="button" class="collapsible">Will e-certificates be given?</button>
+<div class="content"><p>Yes, e-certificates will be issued after the event ends.</p></div>
+</section>
+</div>
+
+<script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
